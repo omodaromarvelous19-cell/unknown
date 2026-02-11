@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For My Love ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="unknown.css">
+</head>
+<body>
+
+<!-- LOCK SCREEN -->
+<div id="lockScreen" class="lock-screen">
+    <div class="lock-card">
+        <div class="heart-icon">❤️</div>
+        <h2>Only for Someone Special 💕</h2>
+        <p>Enter our secret to unlock my heart</p>
+
+        <input type="password" id="passwordInput" placeholder="Enter secret..." />
+        <button id="unlockBtn">Unlock 💖</button>
+        <button id="hintBtn" class="hint">Need a hint? 👀</button>
+
+        <p id="errorMessage"></p>
+    </div>
+</div>
+
+<!-- LANDING -->
+<section class="landing">
+    <div class="container">
+        <h1 id="mainTitle"></h1>
+        <button id="loveBtn">Click if you love me 😏</button>
+    </div>
+</section>
+
+<!-- LOVE STORY -->
+<section id="loveStory" class="love-story">
+    <h2>Welcome to Our Love Story ❤️</h2>
+    <p id="typedText"></p>
+
+    <div class="timeline">
+        <div class="timeline-item">❤️ The Day We Met</div>
+        <div class="timeline-item">📞 Our First Call</div>
+        <div class="timeline-item">💬 Late Night Conversations</div>
+        <div class="timeline-item">✨ Every Moment With You</div>
+    </div>
+
+    <div class="proposal">
+        <h3>Will you continue this journey with me? 💍</h3>
+        <div class="buttons">
+            <button id="yesBtn">YES 💖</button>
+            <button id="noBtn">NO 😒</button>
+        </div>
+        <p id="proposalMessage"></p>
+    </div>
+
+    <div class="music-control">
+        <button id="musicBtn">Play Music 🎵</button>
+    </div>
+</section>
+
+<audio id="bgMusic" loop>
+    <source src="music/12.mp3" type="audio/mpeg">
+</audio>
+
+<canvas id="confettiCanvas"></canvas>
+
+<script src="unknown.js"></script>
+</body>
+</html>
